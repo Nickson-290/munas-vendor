@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="MUNA'S VENDOR — thoughtful little luxuries, beautiful gifts and everyday accessories.">
+  <title>MUNA'S VENDOR — Little Luxuries, Beautifully Chosen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little something lovely is waiting for you <span>✦</span> Shop your favourites</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Muna's Vendor home"><span class="brand-mark">M</span><span>MUNA'S <i>VENDOR</i></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a><a href="#shop">Shop all</a><a href="#categories">Collections</a><a href="#story">Our story</a>
+    </nav>
+    <div class="header-actions"><button class="icon-button" id="searchToggle" aria-label="Show search">⌕</button><button class="bag-button" id="bagButton" aria-label="Shopping bag">Bag <span id="bagCount">0</span></button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE LITTLE LUXURY EDIT</p>
+        <h1>Little luxuries.<br><em>Lovely moments.</em></h1>
+        <p class="hero-description">Thoughtful accessories, feel-good treats and beautiful gifts for every version of you.</p>
+        <a class="primary-button" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="sparkle">✳</span><span>Curated with love, picked just for you.</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Elegant selection of jewellery and beauty accessories">
+        <div class="hero-photo"></div><div class="hero-stamp">A touch<br>of lovely <b>✦</b></div><div class="hero-caption">YOUR EVERYDAY, ELEVATED</div>
+      </div>
+    </section>
+    <section class="trust-strip"><div><b>✧</b> Thoughtfully selected</div><div><b>♡</b> Gift-ready favourites</div><div><b>✦</b> Easy WhatsApp ordering</div></section>
+    <section class="section categories-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Something for <em>every mood.</em></h2></div><a class="text-link" href="#shop">View all collections ↗</a></div>
+      <div class="category-grid">
+        <button class="category-tile cat-jewellery" data-category="Jewellery"><span class="category-image"></span><span>Jewellery <i>Explore ↗</i></span></button>
+        <button class="category-tile cat-gifts" data-category="Gift Sets"><span class="category-image"></span><span>Gift sets <i>Explore ↗</i></span></button>
+        <button class="category-tile cat-beauty" data-category="Beauty"><span class="category-image"></span><span>Beauty treats <i>Explore ↗</i></span></button>
+        <button class="category-tile cat-everyday" data-category="Everyday"><span class="category-image"></span><span>Everyday finds <i>Explore ↗</i></span></button>
+      </div>
+    </section>
+    <section class="shop-section" id="shop">
+      <div class="section-heading shop-heading"><div><p class="eyebrow">THE MUNA EDIT</p><h2>Lovely things, <em>waiting for you.</em></h2><p class="muted">A few favourites to make the everyday feel special.</p></div></div>
+      <div class="shop-tools"><label class="search-field"><span>⌕</span><input id="productSearch" type="search" placeholder="Search the collection..." aria-label="Search products"></label><div class="filter-list" id="filters"><button class="filter-chip active" data-filter="All">All items</button><button class="filter-chip" data-filter="Jewellery">Jewellery</button><button class="filter-chip" data-filter="Gift Sets">Gift sets</button><button class="filter-chip" data-filter="Beauty">Beauty</button><button class="filter-chip" data-filter="Everyday">Everyday</button></div></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="sample-note">Product names, photos and prices shown here are sample content for the first website preview. They will be replaced with your real catalogue.</p>
+    </section>
+    <section class="story-section" id="story"><div class="story-image"></div><div class="story-copy"><p class="eyebrow">A LITTLE ABOUT US</p><h2>It's the little things<br>that make a <em>moment.</em></h2><p>MUNA'S VENDOR is your happy place for thoughtful gifts, pretty accessories and everyday essentials. We're here to help you find something lovely — for yourself or someone special.</p><a class="text-link" href="#shop">Find your little luxury ↗</a></div></section>
+    <section class="closing-banner"><p class="eyebrow">A LOVELY FIND IS JUST A CLICK AWAY</p><h2>Your next favourite thing<br>is <em>waiting here.</em></h2><a class="primary-button" href="#shop">Shop the edit <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>MUNA'S <i>VENDOR</i></span></a><p>Little luxuries, lovely moments.</p><div class="footer-links"><a href="#shop">Shop</a><a href="#categories">Collections</a><a href="#story">Our story</a></div><small>© <span id="year"></span> MUNA'S VENDOR. Made with love.</small></footer>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">YOUR PICKS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeBag" aria-label="Close bag">×</button></div><div id="bagItems" class="bag-items"><p class="empty-bag">Your bag is waiting for something lovely.</p></div><div class="drawer-foot"><div class="total-line"><span>Estimated total</span><strong id="bagTotal">₦0</strong></div><p>Sample prices only. Final prices and delivery will be confirmed with you.</p><button class="primary-button checkout-button" id="checkoutButton">Continue to order <span>↗</span></button></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
